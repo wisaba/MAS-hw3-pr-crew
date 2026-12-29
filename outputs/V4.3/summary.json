@@ -1,0 +1,40 @@
+{
+  "by_issue": [
+    {
+      "config": "baseline",
+      "issue": 2,
+      "runs": 3,
+      "localized": 3,
+      "syntax_valid_patch": 3,
+      "public_pass": 3,
+      "oracle_pass": 3,
+      "any_success": true,
+      "infrastructure_errors": 0,
+      "mean_tokens": 4433.666666666667,
+      "mean_seconds": 10.718333333333334
+    },
+    {
+      "config": "team",
+      "issue": 2,
+      "runs": 3,
+      "localized": 3,
+      "syntax_valid_patch": 3,
+      "public_pass": 3,
+      "oracle_pass": 3,
+      "any_success": true,
+      "infrastructure_errors": 0,
+      "mean_tokens": 9215.666666666666,
+      "mean_seconds": 24.951999999999998
+    }
+  ],
+  "aggregate": {
+    "baseline": {
+      "pass_at_3": 1.0,
+      "run_success_rate": 1.0
+    },
+    "team": {
+      "pass_at_3": 1.0,
+      "run_success_rate": 1.0
+    }
+  }
+}

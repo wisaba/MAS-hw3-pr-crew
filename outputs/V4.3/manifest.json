@@ -1,0 +1,196 @@
+{
+  "harness_sha256": "64c0030a7ef0c2c84e8380b9a62ed6ee933b7101a2401ea7da0c28227770382a",
+  "protocol_version": "4.3",
+  "profile": "D",
+  "protocol_settings": {
+    "profile": "D",
+    "patch_validator": "v43-model-selected-ast-statement-with-exact-source",
+    "public_contract_decomposition": true,
+    "investigator_policy": "initial_only_then_decomposed_engineer_calls_under_four_call_cap",
+    "prompt_version": 5,
+    "adaptive_context": true,
+    "targeted_rework": true,
+    "initial_context_chars": 9000,
+    "expanded_context_chars": 14000,
+    "max_calls": 4
+  },
+  "starter_commit": "06a5ca3452c9b487de5a75f9a940e7ac46e5f744",
+  "variable": "one engineer vs independent investigator plus engineer",
+  "model": "qwen3:8b",
+  "model_provenance": {
+    "model": "qwen3:8b",
+    "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "ollama_version": {
+      "version": "0.13.4"
+    },
+    "hardware": "Tesla T4, 15360 MiB",
+    "size_vram_bytes": 6781837440,
+    "context_length": 16384,
+    "thinking": false,
+    "endpoint": "http://127.0.0.1:11434",
+    "sample_answer": "OK.",
+    "recorded_at_utc": "2026-12-28T07:09:15Z"
+  },
+  "configurations": [
+    "baseline",
+    "team"
+  ],
+  "issues": [
+    2
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "jobs": [
+    {
+      "issue": 2,
+      "seed": 33,
+      "config": "baseline",
+      "phase": "paired"
+    },
+    {
+      "issue": 2,
+      "seed": 11,
+      "config": "team",
+      "phase": "paired"
+    },
+    {
+      "issue": 2,
+      "seed": 22,
+      "config": "team",
+      "phase": "paired"
+    },
+    {
+      "issue": 2,
+      "seed": 33,
+      "config": "team",
+      "phase": "paired"
+    },
+    {
+      "issue": 2,
+      "seed": 22,
+      "config": "baseline",
+      "phase": "paired"
+    },
+    {
+      "issue": 2,
+      "seed": 11,
+      "config": "baseline",
+      "phase": "paired"
+    }
+  ],
+  "temperature": 0.25,
+  "context_length": 16384,
+  "thinking": false,
+  "graph_retrieval": true,
+  "retrieval_characters": 9000,
+  "max_output_tokens_per_call": 4096,
+  "max_calls_per_run": 4,
+  "aggregate_token_cap_per_run": 65000,
+  "max_repair_rounds": 3,
+  "execution": "docker",
+  "controller_python": "3.12.3",
+  "controller_platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "test_backend_provenance": {
+    "python": "3.11.18",
+    "pytest": "8.3.3",
+    "image": "pr-crew-sandbox",
+    "image_id": "sha256:7fc132757dc550aff0cbb87a8928458bf7620adece7f323c4b6a9fe92a604fdd",
+    "execution": "docker",
+    "model_transport": "authenticated_buffered_bridge"
+  },
+  "public_input_sha256": {
+    "src/taskflow/__init__.py": "467c124d7d4c4ead92b0ffe9cb7c41bc4d40a0fe8983b8b77f37bf6c3e25dae4",
+    "src/taskflow/cache.py": "69758c8dc30490e8b55477517347ba1ead8022d9e024a519da4f1825d1fa04d3",
+    "src/taskflow/cli.py": "3499fe125129b1a3133b31817e480b8174624f8c74aeb324f389454000c42cb8",
+    "src/taskflow/config.py": "d8ef838257e4ccd06406ab729ae4e57eeeeb3894a3896dddae7d66107d57a7e1",
+    "src/taskflow/graph.py": "9570ae97fe3ffcdc9a9eeb85ec5977a5e8d6fb14da5ed1d5cf81ac72c26c567c",
+    "src/taskflow/hooks.py": "006e2742eda3848894faea74a595156052b6e7c1045f87a0be1f3d5f83a130fc",
+    "src/taskflow/inspector.py": "965b00709fa574bb29c1ce6bb9c6012ad36d6fa09f3931f896af24b05fa16588",
+    "src/taskflow/metrics.py": "9d0ab74982e655c7d86cd47eabe3b75a3de3cdf680130245849501e487e47718",
+    "src/taskflow/models.py": "e846db003bc8d2fdb6a29cf793ffd695fa4c3c5f7fef60cc473264b8dcfaa85c",
+    "src/taskflow/parser.py": "67d25d5cc980bfe4fdf6cef46de93283e862a5a7c5dc56e9c19469e687e90f8a",
+    "src/taskflow/registry.py": "f1abd9db3ec3c6589e0462796084385653234d78d80e2897be26ef5d05f48bd8",
+    "src/taskflow/reporter.py": "d56795df128384e8bc18461116c44de1df3d56491e11e8d9867dec366c845728",
+    "src/taskflow/runner.py": "2c81344cbd051864ef577a82b7522446ed3443203147292f717c067dcec57c22",
+    "src/taskflow/scheduler.py": "9b447fcfbfce55a6e29e9c518c14acde48eb983b07839d228e08da0c51958ff7",
+    "src/taskflow/serializers.py": "243a9745c28500e0bfa182318b1725f22af37333d8881238b4aaba0b2c95012e",
+    "src/taskflow/validators.py": "56c1e396f3ceadc25e532bd7b0b76e7df69846c4c6d3b4f5e09a91ae76a211ff",
+    "tests/test_cache.py": "30d15e48a5583f3f18afdd25195f95fbe75840cf3129d8e578084ac1c98e1a69",
+    "tests/test_config_validator_inspector.py": "bc25b8a7269efc4c9d7269919a7d6b2c4d70e9b943c5e08d4972434613a0799c",
+    "tests/test_graph.py": "c196d0f1e6d885232c1dcaddab31424a5870d9ec98458456a6d0bd561060fd1c",
+    "tests/test_parser.py": "e950f4398dd573caa37a79fc38004e989a23874b7c1cfb597c96304d1febc6fe",
+    "tests/test_reporter_cli.py": "acef8f9873525bfcdddb38acda5d0e4c80805448d924bc40e8be2a5bb82bb69a",
+    "tests/test_runner.py": "f083e7380c7212f4e298decd0cfebc58057f8dd6903117e68b9a6dc78a36f8d7",
+    "workflows/demo.tfw": "312a7c31a75c42db627195f4f26bcdd6bc7762bec026157ab413e583e6d92d35",
+    "workflows/etl_pipeline.tfw": "c3994cc751dfda646ab502b2cef3e57713aab7cd3f6b48002f2c72a463fb1274",
+    "workflows/release_audit.tfw": "effe1a1e68b5b32ad9a12561f38ba1e4866dd6c7ed4d5ec5a620c56fe7db1a8c",
+    "workflows/sample_buggy.tfw": "9a606f98cd4973c039e09a9673c16c69c83425855fef7e5272ed77a786c4a76c",
+    "docs/ARCHITECTURE.md": "3990ce763e36044fc1ab8b77d9d8c109e0d0a3319d0b2066250e82277b03918d",
+    "pyproject.toml": "c48299fd8ae1321016bcf22b457bddcbe6635ec8385d92b861d20ed2ae193449",
+    "README.md": "0ccc9db9097bc73875a20db0f0885aca584cd61a9dcd2fe09ec6e8722e0375d7"
+  },
+  "issue_sha256": {
+    "ISSUE-01-retry-off-by-one.md": "c720af3a272f8d1689e4dfa6500f1ca51cf60bec77e3077cfdd3f32055aee481",
+    "ISSUE-02-stale-cache-invalidation.md": "4d0b75d3d8f85431aef4c5d89e44a5d7f4d1759da205b69af39e4ad493100a6e",
+    "ISSUE-03-dry-run-and-json-report.md": "0b19996c8fb32ecea23a64bbf6452d90621a5af378281c36103345cb1c46ecd3",
+    "ISSUE-04-release-audit-workflow-crash.md": "c1b7a518f4f622bc44b01768c443aa18b84f54b01bae8eba380d3e429b2afa09",
+    "ISSUE-05-parser-comments-and-duplicates.md": "6ef633241974575e845f4de741a0c777d84589fa47292c7e8c5a5c69568bc4a5",
+    "ISSUE-06-parallel-execution-and-state-isolation.md": "29629d0d1f9e8da2f563e32021a39b1ec10a2d0d08c8281326e39dda831c61fc",
+    "ISSUE-07-conditional-when-execution.md": "3b738b28354d9f7f0f2de1ce819c6ea54195a6cfb68cc4ae0cdf0af7e34fc2a4"
+  },
+  "source_sha256": {
+    "src/taskflow/__init__.py": "467c124d7d4c4ead92b0ffe9cb7c41bc4d40a0fe8983b8b77f37bf6c3e25dae4",
+    "src/taskflow/cache.py": "69758c8dc30490e8b55477517347ba1ead8022d9e024a519da4f1825d1fa04d3",
+    "src/taskflow/cli.py": "3499fe125129b1a3133b31817e480b8174624f8c74aeb324f389454000c42cb8",
+    "src/taskflow/config.py": "d8ef838257e4ccd06406ab729ae4e57eeeeb3894a3896dddae7d66107d57a7e1",
+    "src/taskflow/graph.py": "9570ae97fe3ffcdc9a9eeb85ec5977a5e8d6fb14da5ed1d5cf81ac72c26c567c",
+    "src/taskflow/hooks.py": "006e2742eda3848894faea74a595156052b6e7c1045f87a0be1f3d5f83a130fc",
+    "src/taskflow/inspector.py": "965b00709fa574bb29c1ce6bb9c6012ad36d6fa09f3931f896af24b05fa16588",
+    "src/taskflow/metrics.py": "9d0ab74982e655c7d86cd47eabe3b75a3de3cdf680130245849501e487e47718",
+    "src/taskflow/models.py": "e846db003bc8d2fdb6a29cf793ffd695fa4c3c5f7fef60cc473264b8dcfaa85c",
+    "src/taskflow/parser.py": "67d25d5cc980bfe4fdf6cef46de93283e862a5a7c5dc56e9c19469e687e90f8a",
+    "src/taskflow/registry.py": "f1abd9db3ec3c6589e0462796084385653234d78d80e2897be26ef5d05f48bd8",
+    "src/taskflow/reporter.py": "d56795df128384e8bc18461116c44de1df3d56491e11e8d9867dec366c845728",
+    "src/taskflow/runner.py": "2c81344cbd051864ef577a82b7522446ed3443203147292f717c067dcec57c22",
+    "src/taskflow/scheduler.py": "9b447fcfbfce55a6e29e9c518c14acde48eb983b07839d228e08da0c51958ff7",
+    "src/taskflow/serializers.py": "243a9745c28500e0bfa182318b1725f22af37333d8881238b4aaba0b2c95012e",
+    "src/taskflow/validators.py": "56c1e396f3ceadc25e532bd7b0b76e7df69846c4c6d3b4f5e09a91ae76a211ff"
+  },
+  "original_public_sha256": {
+    "tests/test_cache.py": "30d15e48a5583f3f18afdd25195f95fbe75840cf3129d8e578084ac1c98e1a69",
+    "tests/test_config_validator_inspector.py": "bc25b8a7269efc4c9d7269919a7d6b2c4d70e9b943c5e08d4972434613a0799c",
+    "tests/test_graph.py": "c196d0f1e6d885232c1dcaddab31424a5870d9ec98458456a6d0bd561060fd1c",
+    "tests/test_parser.py": "e950f4398dd573caa37a79fc38004e989a23874b7c1cfb597c96304d1febc6fe",
+    "tests/test_reporter_cli.py": "acef8f9873525bfcdddb38acda5d0e4c80805448d924bc40e8be2a5bb82bb69a",
+    "tests/test_runner.py": "f083e7380c7212f4e298decd0cfebc58057f8dd6903117e68b9a6dc78a36f8d7"
+  },
+  "oracle_sha256": {
+    "run_eval.py": "c7ad556407f7a98e6aa80a58991cf7fcd94b11cc88dc9f758ed3fb991b6cb23a",
+    "test_issue_01.py": "e24688008b321a0d08d07c1c889fe52cb99f1a80e96952a05a23359e9ccbbacd",
+    "test_issue_02.py": "8669706fb112ecaf003b334ba37627a46503e143fc521355dd7c9095af2b2bf4",
+    "test_issue_03.py": "c6d3ab2558aaf7d2785335b337f7c5d24e1af00bbd976dd5a7513d23681ba285",
+    "test_issue_04.py": "1a9ea54ea5264810048ea8f085f982de9c37aae9f397e5deee2a4b20399cb1a4",
+    "test_issue_05.py": "79a4ec819b964d3c016f1c62bc341cea1e88c97b368c4f634e2bb0ba69c538fc",
+    "test_issue_06.py": "1cff6e69ba9b60fb081faffa1736562582380ec4366cd5645d6e34879f41ab5f",
+    "test_issue_07.py": "66145812fe3d8e98387db9c78bdb5d212242fe791c2aba790210ca44a1d498d0"
+  },
+  "dependency_lock_sha256": "e045f329574589fcfdb15b89d4af9b48118018045c667b00a8c56fe6b9ceab0b",
+  "public_reproduction_sha256": {
+    "issue01.py": "b1f7ec1eb70733322b987cb243ffdfb82a242306a8818f0754dd6f9c918b8e23",
+    "issue02.py": "0dfe46b361109b2ce52432663c07f4f51e6cf5ab0525e6cf0b49bb216f4dfeca",
+    "issue03.py": "7697a5365d33437b98968e1c9cb7ec7cca4bcebf8d91c88d8d223911a8749a07",
+    "issue04.py": "0b055ca65e725520da2d098818825b63a831800b79040937f2743eec669936c1",
+    "issue05.py": "3237e2d3712faf494f2de332cac418b8e1a8e3df26acca784dea2aeb1cc0687e",
+    "issue06.py": "921b4cfb5022b8f5ca664c521967fd09a8ba84903411d7140ad634ff20f112af",
+    "issue07.py": "c6f6c5db12d0c07ea961aa0b85c6908ae0aedffe707d88962acc53662b542686"
+  },
+  "budget_note": "Shared input+output cap across all agents; UTF-8 bytes reserve input conservatively. Unused budget is not forced to be spent.",
+  "pass_at_3": "For exactly three seeds: fraction of paired issues with any external success in three independent attempts per configuration.",
+  "coverage_note": "Remaining issues are a coverage phase, not additional paired repetitions.",
+  "team_handoff": "Initial investigator, verified public chunk IDs, unverified findings; profile D explicit public requirement decomposition into AST statement proposals; atomic rollback and bounded rework",
+  "seed_policy": "seed + per-role call index - 1; engineer seeds match across modes",
+  "oracle_policy": "All proposals and repairs finish and all diffs freeze before external grading. Oracle feedback is never returned to a model."
+}

@@ -1,0 +1,7 @@
+run,phase,issue,config,seed,localized,syntax_valid_patch,public_pass,oracle_pass,public_tests_unchanged,rework_count,llm_calls,transport_errors,transport_retries,tokens_accounted,seconds,status,patch_count,rollback_count,collection_checks,skipped_noop_or_duplicate,investigator_refreshes,failure_counts
+paired_issue02_baseline_seed33,paired,2,baseline,33,True,True,True,True,True,0,2,0,0,4426,10.827,public_pass,1,0,1,0,0,{}
+paired_issue02_team_seed11,paired,2,team,11,True,True,True,True,True,0,3,0,0,9006,21.467,public_pass,1,0,1,0,0,{}
+paired_issue02_team_seed22,paired,2,team,22,True,True,True,True,True,0,3,0,0,9506,28.571,public_pass,1,0,1,0,0,{}
+paired_issue02_team_seed33,paired,2,team,33,True,True,True,True,True,0,3,0,0,9135,24.818,public_pass,1,0,1,0,0,{}
+paired_issue02_baseline_seed22,paired,2,baseline,22,True,True,True,True,True,0,2,0,0,4438,10.893,public_pass,1,0,1,0,0,{}
+paired_issue02_baseline_seed11,paired,2,baseline,11,True,True,True,True,True,0,2,0,0,4437,10.435,public_pass,1,0,1,0,0,{}

@@ -1,0 +1,11 @@
+{
+  "returncode": 0,
+  "output": "...                                                                      [100%]\n3 passed in 0.02s\n",
+  "timeout": false,
+  "seconds": 0.422,
+  "filesystem_isolation": "docker",
+  "docker_image": "sha256:7fc132757dc550aff0cbb87a8928458bf7620adece7f323c4b6a9fe92a604fdd",
+  "passed": true,
+  "execution": "docker",
+  "layout": "official starter layout in a separate temporary evaluation directory"
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "badge": "Toolsmith",
+    "observed": true,
+    "evidence": "runs/paired_issue02_baseline_seed33/events.jsonl event #13"
+  },
+  {
+    "badge": "Cartographer",
+    "observed": true,
+    "evidence": "runs/paired_issue02_baseline_seed33/events.jsonl event #18"
+  },
+  {
+    "badge": "Team Player",
+    "observed": true,
+    "evidence": "runs/paired_issue02_team_seed11/events.jsonl event #20"
+  },
+  {
+    "badge": "Local Hero",
+    "observed": true,
+    "evidence": "runs/paired_issue02_baseline_seed33/events.jsonl event #22"
+  },
+  {
+    "badge": "Little Scientist",
+    "observed": true,
+    "evidence": "manifest.json; results.csv; summary.json; patches_frozen.json"
+  }
+]

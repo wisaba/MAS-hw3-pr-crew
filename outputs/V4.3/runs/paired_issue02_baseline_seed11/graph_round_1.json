@@ -1,0 +1,5336 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "kind": "file",
+      "path": "src/taskflow/__init__.py",
+      "id": "src/taskflow/__init__.py"
+    },
+    {
+      "id": "module:taskflow.cache"
+    },
+    {
+      "id": "module:taskflow.config"
+    },
+    {
+      "id": "module:taskflow.graph"
+    },
+    {
+      "id": "module:taskflow.hooks"
+    },
+    {
+      "id": "module:taskflow.inspector"
+    },
+    {
+      "id": "module:taskflow.metrics"
+    },
+    {
+      "id": "module:taskflow.models"
+    },
+    {
+      "id": "module:taskflow.parser"
+    },
+    {
+      "id": "module:taskflow.registry"
+    },
+    {
+      "id": "module:taskflow.reporter"
+    },
+    {
+      "id": "module:taskflow.runner"
+    },
+    {
+      "id": "module:taskflow.scheduler"
+    },
+    {
+      "id": "module:taskflow.serializers"
+    },
+    {
+      "id": "module:taskflow.validators"
+    },
+    {
+      "kind": "file",
+      "path": "src/taskflow/cache.py",
+      "id": "src/taskflow/cache.py"
+    },
+    {
+      "id": "module:__future__"
+    },
+    {
+      "id": "module:pathlib"
+    },
+    {
+      "id": "module:typing"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/cache.py",
+      "start": 13,
+      "end": 99,
+      "id": "src/taskflow/cache.py::ResultCache"
+    },
+    {
+      "id": "call:KeyError"
+    },
+    {
+      "id": "call:pop"
+    },
+    {
+      "id": "call:clear"
+    },
+    {
+      "id": "call:len"
+    },
+    {
+      "id": "call:Path"
+    },
+    {
+      "id": "call:mkdir"
+    },
+    {
+      "id": "call:hexdigest"
+    },
+    {
+      "id": "call:exists"
+    },
+    {
+      "id": "call:write_text"
+    },
+    {
+      "id": "call:glob"
+    },
+    {
+      "id": "call:size"
+    },
+    {
+      "id": "call:loads"
+    },
+    {
+      "id": "call:dumps"
+    },
+    {
+      "id": "call:unlink"
+    },
+    {
+      "id": "call:round"
+    },
+    {
+      "id": "call:sha256"
+    },
+    {
+      "id": "call:read_text"
+    },
+    {
+      "id": "call:encode"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/cache.py",
+      "start": 16,
+      "end": 22,
+      "id": "src/taskflow/cache.py::ResultCache::__init__"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/cache.py",
+      "start": 24,
+      "end": 35,
+      "id": "src/taskflow/cache.py::ResultCache::compute_key"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/cache.py",
+      "start": 37,
+      "end": 43,
+      "id": "src/taskflow/cache.py::ResultCache::has"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/cache.py",
+      "start": 45,
+      "end": 58,
+      "id": "src/taskflow/cache.py::ResultCache::get"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/cache.py",
+      "start": 60,
+      "end": 65,
+      "id": "src/taskflow/cache.py::ResultCache::set"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/cache.py",
+      "start": 67,
+      "end": 76,
+      "id": "src/taskflow/cache.py::ResultCache::invalidate"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/cache.py",
+      "start": 78,
+      "end": 85,
+      "id": "src/taskflow/cache.py::ResultCache::clear"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/cache.py",
+      "start": 87,
+      "end": 89,
+      "id": "src/taskflow/cache.py::ResultCache::size"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/cache.py",
+      "start": 91,
+      "end": 99,
+      "id": "src/taskflow/cache.py::ResultCache::stats"
+    },
+    {
+      "kind": "file",
+      "path": "src/taskflow/cli.py",
+      "id": "src/taskflow/cli.py"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/cli.py",
+      "start": 21,
+      "end": 36,
+      "id": "src/taskflow/cli.py::_handle_run"
+    },
+    {
+      "id": "call:parse_workflow_file"
+    },
+    {
+      "id": "call:WorkflowConfig"
+    },
+    {
+      "id": "call:TaskRunner"
+    },
+    {
+      "id": "call:run"
+    },
+    {
+      "id": "call:print"
+    },
+    {
+      "id": "call:ResultCache"
+    },
+    {
+      "id": "call:format_report"
+    },
+    {
+      "id": "call:build_default_registry"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/cli.py",
+      "start": 39,
+      "end": 52,
+      "id": "src/taskflow/cli.py::_handle_validate"
+    },
+    {
+      "id": "call:WorkflowValidator"
+    },
+    {
+      "id": "call:validate"
+    },
+    {
+      "id": "call:keys"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/cli.py",
+      "start": 55,
+      "end": 65,
+      "id": "src/taskflow/cli.py::_handle_inspect"
+    },
+    {
+      "id": "call:explain_workflow"
+    },
+    {
+      "id": "call:enumerate"
+    },
+    {
+      "id": "call:join"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/cli.py",
+      "start": 68,
+      "end": 72,
+      "id": "src/taskflow/cli.py::_handle_graph"
+    },
+    {
+      "id": "call:WorkflowGraph"
+    },
+    {
+      "id": "call:to_dot"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/cli.py",
+      "start": 75,
+      "end": 125,
+      "id": "src/taskflow/cli.py::main"
+    },
+    {
+      "id": "call:ArgumentParser"
+    },
+    {
+      "id": "call:add_subparsers"
+    },
+    {
+      "id": "call:add_parser"
+    },
+    {
+      "id": "call:add_argument"
+    },
+    {
+      "id": "call:parse_args"
+    },
+    {
+      "id": "call:_handle_run"
+    },
+    {
+      "id": "call:_handle_validate"
+    },
+    {
+      "id": "call:_handle_inspect"
+    },
+    {
+      "id": "call:_handle_graph"
+    },
+    {
+      "kind": "file",
+      "path": "src/taskflow/config.py",
+      "id": "src/taskflow/config.py"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/config.py",
+      "start": 16,
+      "end": 24,
+      "id": "src/taskflow/config.py::_parse_bool"
+    },
+    {
+      "id": "call:isinstance"
+    },
+    {
+      "id": "call:lower"
+    },
+    {
+      "id": "call:ConfigError"
+    },
+    {
+      "id": "call:strip"
+    },
+    {
+      "id": "call:str"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/config.py",
+      "start": 27,
+      "end": 64,
+      "id": "src/taskflow/config.py::load_config_from_dict"
+    },
+    {
+      "id": "call:set"
+    },
+    {
+      "id": "call:_parse_bool"
+    },
+    {
+      "id": "call:int"
+    },
+    {
+      "id": "call:sorted"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/config.py",
+      "start": 67,
+      "end": 84,
+      "id": "src/taskflow/config.py::load_config_from_env"
+    },
+    {
+      "id": "call:items"
+    },
+    {
+      "id": "call:load_config_from_dict"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/config.py",
+      "start": 87,
+      "end": 123,
+      "id": "src/taskflow/config.py::load_config"
+    },
+    {
+      "id": "call:load_config_from_env"
+    },
+    {
+      "id": "call:update"
+    },
+    {
+      "id": "call:getattr"
+    },
+    {
+      "id": "call:upper"
+    },
+    {
+      "kind": "file",
+      "path": "src/taskflow/graph.py",
+      "id": "src/taskflow/graph.py"
+    },
+    {
+      "id": "module:collections"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/graph.py",
+      "start": 12,
+      "end": 164,
+      "id": "src/taskflow/graph.py::WorkflowGraph"
+    },
+    {
+      "id": "call:_build"
+    },
+    {
+      "id": "call:list"
+    },
+    {
+      "id": "call:deque"
+    },
+    {
+      "id": "call:get_roots"
+    },
+    {
+      "id": "call:detect_cycles"
+    },
+    {
+      "id": "call:heapify"
+    },
+    {
+      "id": "call:topological_sort"
+    },
+    {
+      "id": "call:max"
+    },
+    {
+      "id": "call:append"
+    },
+    {
+      "id": "call:sort"
+    },
+    {
+      "id": "call:popleft"
+    },
+    {
+      "id": "call:add"
+    },
+    {
+      "id": "call:heappop"
+    },
+    {
+      "id": "call:CycleDetectedError"
+    },
+    {
+      "id": "call:values"
+    },
+    {
+      "id": "call:extend"
+    },
+    {
+      "id": "call:dfs"
+    },
+    {
+      "id": "call:MissingDependencyError"
+    },
+    {
+      "id": "call:heappush"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/graph.py",
+      "start": 15,
+      "end": 19,
+      "id": "src/taskflow/graph.py::WorkflowGraph::__init__"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/graph.py",
+      "start": 21,
+      "end": 35,
+      "id": "src/taskflow/graph.py::WorkflowGraph::_build"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/graph.py",
+      "start": 37,
+      "end": 39,
+      "id": "src/taskflow/graph.py::WorkflowGraph::get_upstream"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/graph.py",
+      "start": 41,
+      "end": 43,
+      "id": "src/taskflow/graph.py::WorkflowGraph::get_downstream"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/graph.py",
+      "start": 45,
+      "end": 47,
+      "id": "src/taskflow/graph.py::WorkflowGraph::get_roots"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/graph.py",
+      "start": 49,
+      "end": 51,
+      "id": "src/taskflow/graph.py::WorkflowGraph::get_leaves"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/graph.py",
+      "start": 53,
+      "end": 62,
+      "id": "src/taskflow/graph.py::WorkflowGraph::ancestors"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/graph.py",
+      "start": 64,
+      "end": 73,
+      "id": "src/taskflow/graph.py::WorkflowGraph::descendants"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/graph.py",
+      "start": 75,
+      "end": 96,
+      "id": "src/taskflow/graph.py::WorkflowGraph::detect_cycles"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/graph.py",
+      "start": 98,
+      "end": 121,
+      "id": "src/taskflow/graph.py::WorkflowGraph::topological_sort"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/graph.py",
+      "start": 123,
+      "end": 141,
+      "id": "src/taskflow/graph.py::WorkflowGraph::execution_levels"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/graph.py",
+      "start": 143,
+      "end": 152,
+      "id": "src/taskflow/graph.py::WorkflowGraph::critical_path_depth"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/graph.py",
+      "start": 154,
+      "end": 164,
+      "id": "src/taskflow/graph.py::WorkflowGraph::to_dot"
+    },
+    {
+      "kind": "file",
+      "path": "src/taskflow/hooks.py",
+      "id": "src/taskflow/hooks.py"
+    },
+    {
+      "id": "module:dataclasses"
+    },
+    {
+      "id": "module:enum"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/hooks.py",
+      "start": 14,
+      "end": 23,
+      "id": "src/taskflow/hooks.py::HookEvent"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/hooks.py",
+      "start": 29,
+      "end": 68,
+      "id": "src/taskflow/hooks.py::HookManager"
+    },
+    {
+      "id": "call:RLock"
+    },
+    {
+      "id": "call:callback"
+    },
+    {
+      "id": "call:dict"
+    },
+    {
+      "id": "call:HookError"
+    },
+    {
+      "id": "call:type"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/hooks.py",
+      "start": 32,
+      "end": 38,
+      "id": "src/taskflow/hooks.py::HookManager::__init__"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/hooks.py",
+      "start": 40,
+      "end": 43,
+      "id": "src/taskflow/hooks.py::HookManager::subscribe"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/hooks.py",
+      "start": 45,
+      "end": 49,
+      "id": "src/taskflow/hooks.py::HookManager::subscribe_all"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/hooks.py",
+      "start": 51,
+      "end": 63,
+      "id": "src/taskflow/hooks.py::HookManager::emit"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/hooks.py",
+      "start": 65,
+      "end": 68,
+      "id": "src/taskflow/hooks.py::HookManager::listener_count"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/hooks.py",
+      "start": 72,
+      "end": 93,
+      "id": "src/taskflow/hooks.py::AuditLogHook"
+    },
+    {
+      "id": "call:field"
+    },
+    {
+      "id": "call:time"
+    },
+    {
+      "id": "call:get"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/hooks.py",
+      "start": 78,
+      "end": 86,
+      "id": "src/taskflow/hooks.py::AuditLogHook::__call__"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/hooks.py",
+      "start": 88,
+      "end": 93,
+      "id": "src/taskflow/hooks.py::AuditLogHook::events_for_task"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/hooks.py",
+      "start": 97,
+      "end": 113,
+      "id": "src/taskflow/hooks.py::TimingHook"
+    },
+    {
+      "id": "call:perf_counter"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/hooks.py",
+      "start": 104,
+      "end": 113,
+      "id": "src/taskflow/hooks.py::TimingHook::__call__"
+    },
+    {
+      "kind": "file",
+      "path": "src/taskflow/inspector.py",
+      "id": "src/taskflow/inspector.py"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/inspector.py",
+      "start": 11,
+      "end": 24,
+      "id": "src/taskflow/inspector.py::explain_workflow"
+    },
+    {
+      "id": "call:execution_levels"
+    },
+    {
+      "id": "call:get_leaves"
+    },
+    {
+      "id": "call:critical_path_depth"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/inspector.py",
+      "start": 27,
+      "end": 34,
+      "id": "src/taskflow/inspector.py::find_impacted_tasks"
+    },
+    {
+      "id": "call:descendants"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/inspector.py",
+      "start": 37,
+      "end": 54,
+      "id": "src/taskflow/inspector.py::diff_workflows"
+    },
+    {
+      "kind": "file",
+      "path": "src/taskflow/metrics.py",
+      "id": "src/taskflow/metrics.py"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/metrics.py",
+      "start": 12,
+      "end": 52,
+      "id": "src/taskflow/metrics.py::RunMetrics"
+    },
+    {
+      "id": "call:cache_hit_ratio"
+    },
+    {
+      "id": "call:slowest_task"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/metrics.py",
+      "start": 26,
+      "end": 30,
+      "id": "src/taskflow/metrics.py::RunMetrics::slowest_task"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/metrics.py",
+      "start": 32,
+      "end": 36,
+      "id": "src/taskflow/metrics.py::RunMetrics::cache_hit_ratio"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/metrics.py",
+      "start": 38,
+      "end": 52,
+      "id": "src/taskflow/metrics.py::RunMetrics::to_dict"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/metrics.py",
+      "start": 55,
+      "end": 86,
+      "id": "src/taskflow/metrics.py::MetricsCollector"
+    },
+    {
+      "id": "call:RunMetrics"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/metrics.py",
+      "start": 58,
+      "end": 60,
+      "id": "src/taskflow/metrics.py::MetricsCollector::__init__"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/metrics.py",
+      "start": 62,
+      "end": 64,
+      "id": "src/taskflow/metrics.py::MetricsCollector::record"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/metrics.py",
+      "start": 66,
+      "end": 86,
+      "id": "src/taskflow/metrics.py::MetricsCollector::finalize"
+    },
+    {
+      "kind": "file",
+      "path": "src/taskflow/models.py",
+      "id": "src/taskflow/models.py"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 11,
+      "end": 12,
+      "id": "src/taskflow/models.py::TaskFlowError"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 15,
+      "end": 16,
+      "id": "src/taskflow/models.py::CycleDetectedError"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 19,
+      "end": 20,
+      "id": "src/taskflow/models.py::MissingDependencyError"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 23,
+      "end": 24,
+      "id": "src/taskflow/models.py::WorkflowParseError"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 27,
+      "end": 28,
+      "id": "src/taskflow/models.py::ValidationError"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 31,
+      "end": 32,
+      "id": "src/taskflow/models.py::ConfigError"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 35,
+      "end": 36,
+      "id": "src/taskflow/models.py::SerializationError"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 39,
+      "end": 40,
+      "id": "src/taskflow/models.py::HookError"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 43,
+      "end": 51,
+      "id": "src/taskflow/models.py::TaskStatus"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 55,
+      "end": 76,
+      "id": "src/taskflow/models.py::TaskSpec"
+    },
+    {
+      "id": "call:ValueError"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 68,
+      "end": 76,
+      "id": "src/taskflow/models.py::TaskSpec::__post_init__"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 80,
+      "end": 89,
+      "id": "src/taskflow/models.py::TaskResult"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 93,
+      "end": 114,
+      "id": "src/taskflow/models.py::Workflow"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 100,
+      "end": 102,
+      "id": "src/taskflow/models.py::Workflow::add_task"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 104,
+      "end": 106,
+      "id": "src/taskflow/models.py::Workflow::get_task"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 108,
+      "end": 110,
+      "id": "src/taskflow/models.py::Workflow::task_names"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 112,
+      "end": 114,
+      "id": "src/taskflow/models.py::Workflow::tasks_by_tag"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 118,
+      "end": 135,
+      "id": "src/taskflow/models.py::WorkflowConfig"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 129,
+      "end": 135,
+      "id": "src/taskflow/models.py::WorkflowConfig::__post_init__"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 139,
+      "end": 145,
+      "id": "src/taskflow/models.py::ValidationIssue"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 149,
+      "end": 165,
+      "id": "src/taskflow/models.py::ValidationReport"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 156,
+      "end": 157,
+      "id": "src/taskflow/models.py::ValidationReport::errors"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 160,
+      "end": 161,
+      "id": "src/taskflow/models.py::ValidationReport::warnings"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 164,
+      "end": 165,
+      "id": "src/taskflow/models.py::ValidationReport::is_valid"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 169,
+      "end": 182,
+      "id": "src/taskflow/models.py::ExecutionReport"
+    },
+    {
+      "id": "call:all"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/models.py",
+      "start": 180,
+      "end": 182,
+      "id": "src/taskflow/models.py::ExecutionReport::succeeded"
+    },
+    {
+      "kind": "file",
+      "path": "src/taskflow/parser.py",
+      "id": "src/taskflow/parser.py"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/parser.py",
+      "start": 12,
+      "end": 28,
+      "id": "src/taskflow/parser.py::_coerce_value"
+    },
+    {
+      "id": "call:float"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/parser.py",
+      "start": 31,
+      "end": 152,
+      "id": "src/taskflow/parser.py::parse_workflow"
+    },
+    {
+      "id": "call:flush_task"
+    },
+    {
+      "id": "call:Workflow"
+    },
+    {
+      "id": "call:TaskSpec"
+    },
+    {
+      "id": "call:splitlines"
+    },
+    {
+      "id": "call:startswith"
+    },
+    {
+      "id": "call:split"
+    },
+    {
+      "id": "call:WorkflowParseError"
+    },
+    {
+      "id": "call:_coerce_value"
+    },
+    {
+      "id": "call:endswith"
+    },
+    {
+      "id": "call:bool"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/parser.py",
+      "start": 155,
+      "end": 186,
+      "id": "src/taskflow/parser.py::parse_workflow_file"
+    },
+    {
+      "id": "call:parse_workflow"
+    },
+    {
+      "id": "call:FileNotFoundError"
+    },
+    {
+      "id": "call:add_task"
+    },
+    {
+      "kind": "file",
+      "path": "src/taskflow/registry.py",
+      "id": "src/taskflow/registry.py"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/registry.py",
+      "start": 11,
+      "end": 67,
+      "id": "src/taskflow/registry.py::CommandRegistry"
+    },
+    {
+      "id": "call:resolve_name"
+    },
+    {
+      "id": "call:register"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/registry.py",
+      "start": 14,
+      "end": 20,
+      "id": "src/taskflow/registry.py::CommandRegistry::__init__"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/registry.py",
+      "start": 22,
+      "end": 37,
+      "id": "src/taskflow/registry.py::CommandRegistry::register"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/registry.py",
+      "start": 39,
+      "end": 41,
+      "id": "src/taskflow/registry.py::CommandRegistry::resolve_name"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/registry.py",
+      "start": 43,
+      "end": 46,
+      "id": "src/taskflow/registry.py::CommandRegistry::get"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/registry.py",
+      "start": 48,
+      "end": 50,
+      "id": "src/taskflow/registry.py::CommandRegistry::has"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/registry.py",
+      "start": 52,
+      "end": 54,
+      "id": "src/taskflow/registry.py::CommandRegistry::list_commands"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/registry.py",
+      "start": 56,
+      "end": 59,
+      "id": "src/taskflow/registry.py::CommandRegistry::describe"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/registry.py",
+      "start": 61,
+      "end": 67,
+      "id": "src/taskflow/registry.py::CommandRegistry::as_dict"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/registry.py",
+      "start": 70,
+      "end": 128,
+      "id": "src/taskflow/registry.py::build_default_registry"
+    },
+    {
+      "id": "call:CommandRegistry"
+    },
+    {
+      "id": "call:as_dict"
+    },
+    {
+      "id": "call:format"
+    },
+    {
+      "id": "call:sleep"
+    },
+    {
+      "id": "call:sum"
+    },
+    {
+      "kind": "file",
+      "path": "src/taskflow/reporter.py",
+      "id": "src/taskflow/reporter.py"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/reporter.py",
+      "start": 10,
+      "end": 23,
+      "id": "src/taskflow/reporter.py::compute_stats"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/reporter.py",
+      "start": 26,
+      "end": 47,
+      "id": "src/taskflow/reporter.py::format_text"
+    },
+    {
+      "id": "call:compute_stats"
+    },
+    {
+      "id": "call:repr"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/reporter.py",
+      "start": 50,
+      "end": 69,
+      "id": "src/taskflow/reporter.py::format_markdown"
+    },
+    {
+      "id": "call:replace"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/reporter.py",
+      "start": 72,
+      "end": 80,
+      "id": "src/taskflow/reporter.py::format_report"
+    },
+    {
+      "id": "call:format_text"
+    },
+    {
+      "id": "call:format_markdown"
+    },
+    {
+      "kind": "file",
+      "path": "src/taskflow/runner.py",
+      "id": "src/taskflow/runner.py"
+    },
+    {
+      "id": "module:concurrent.futures"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/runner.py",
+      "start": 25,
+      "end": 236,
+      "id": "src/taskflow/runner.py::TaskRunner"
+    },
+    {
+      "id": "call:range"
+    },
+    {
+      "id": "call:emit"
+    },
+    {
+      "id": "call:TaskResult"
+    },
+    {
+      "id": "call:_execute_with_retries"
+    },
+    {
+      "id": "call:ExecutionScheduler"
+    },
+    {
+      "id": "call:build_plan"
+    },
+    {
+      "id": "call:MetricsCollector"
+    },
+    {
+      "id": "call:finalize"
+    },
+    {
+      "id": "call:ExecutionReport"
+    },
+    {
+      "id": "call:HookManager"
+    },
+    {
+      "id": "call:compute_key"
+    },
+    {
+      "id": "call:has"
+    },
+    {
+      "id": "call:handler"
+    },
+    {
+      "id": "call:record"
+    },
+    {
+      "id": "call:to_dict"
+    },
+    {
+      "id": "call:ThreadPoolExecutor"
+    },
+    {
+      "id": "call:as_completed"
+    },
+    {
+      "id": "call:has_any_failure"
+    },
+    {
+      "id": "call:get_task"
+    },
+    {
+      "id": "call:_run_single_task"
+    },
+    {
+      "id": "call:submit"
+    },
+    {
+      "id": "call:result"
+    },
+    {
+      "id": "call:get_upstream"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/runner.py",
+      "start": 28,
+      "end": 38,
+      "id": "src/taskflow/runner.py::TaskRunner::__init__"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/runner.py",
+      "start": 40,
+      "end": 42,
+      "id": "src/taskflow/runner.py::TaskRunner::register"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/runner.py",
+      "start": 44,
+      "end": 98,
+      "id": "src/taskflow/runner.py::TaskRunner::_execute_with_retries"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/runner.py",
+      "start": 100,
+      "end": 165,
+      "id": "src/taskflow/runner.py::TaskRunner::_run_single_task"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/runner.py",
+      "start": 167,
+      "end": 236,
+      "id": "src/taskflow/runner.py::TaskRunner::run"
+    },
+    {
+      "kind": "file",
+      "path": "src/taskflow/scheduler.py",
+      "id": "src/taskflow/scheduler.py"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/scheduler.py",
+      "start": 13,
+      "end": 19,
+      "id": "src/taskflow/scheduler.py::ExecutionPlan"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/scheduler.py",
+      "start": 22,
+      "end": 57,
+      "id": "src/taskflow/scheduler.py::ExecutionScheduler"
+    },
+    {
+      "id": "call:ExecutionPlan"
+    },
+    {
+      "id": "call:any"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/scheduler.py",
+      "start": 25,
+      "end": 27,
+      "id": "src/taskflow/scheduler.py::ExecutionScheduler::__init__"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/scheduler.py",
+      "start": 29,
+      "end": 39,
+      "id": "src/taskflow/scheduler.py::ExecutionScheduler::build_plan"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/scheduler.py",
+      "start": 41,
+      "end": 53,
+      "id": "src/taskflow/scheduler.py::ExecutionScheduler::failed_upstream_deps"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/scheduler.py",
+      "start": 55,
+      "end": 57,
+      "id": "src/taskflow/scheduler.py::ExecutionScheduler::has_any_failure"
+    },
+    {
+      "kind": "file",
+      "path": "src/taskflow/serializers.py",
+      "id": "src/taskflow/serializers.py"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/serializers.py",
+      "start": 12,
+      "end": 38,
+      "id": "src/taskflow/serializers.py::workflow_to_dict"
+    },
+    {
+      "id": "call:SerializationError"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/serializers.py",
+      "start": 41,
+      "end": 75,
+      "id": "src/taskflow/serializers.py::workflow_to_tfw"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/serializers.py",
+      "start": 78,
+      "end": 95,
+      "id": "src/taskflow/serializers.py::report_to_csv"
+    },
+    {
+      "id": "call:StringIO"
+    },
+    {
+      "id": "call:writer"
+    },
+    {
+      "id": "call:writerow"
+    },
+    {
+      "id": "call:getvalue"
+    },
+    {
+      "kind": "file",
+      "path": "src/taskflow/validators.py",
+      "id": "src/taskflow/validators.py"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/validators.py",
+      "start": 22,
+      "end": 124,
+      "id": "src/taskflow/validators.py::WorkflowValidator"
+    },
+    {
+      "id": "call:ValidationReport"
+    },
+    {
+      "id": "call:ValidationError"
+    },
+    {
+      "id": "call:ValidationIssue"
+    },
+    {
+      "id": "call:match"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/validators.py",
+      "start": 25,
+      "end": 28,
+      "id": "src/taskflow/validators.py::WorkflowValidator::__init__"
+    },
+    {
+      "kind": "symbol",
+      "path": "src/taskflow/validators.py",
+      "start": 30,
+      "end": 124,
+      "id": "src/taskflow/validators.py::WorkflowValidator::validate"
+    }
+  ],
+  "links": [
+    {
+      "kind": "imports",
+      "source": "src/taskflow/__init__.py",
+      "target": "module:taskflow.cache"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/__init__.py",
+      "target": "module:taskflow.config"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/__init__.py",
+      "target": "module:taskflow.graph"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/__init__.py",
+      "target": "module:taskflow.hooks"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/__init__.py",
+      "target": "module:taskflow.inspector"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/__init__.py",
+      "target": "module:taskflow.metrics"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/__init__.py",
+      "target": "module:taskflow.models"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/__init__.py",
+      "target": "module:taskflow.parser"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/__init__.py",
+      "target": "module:taskflow.registry"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/__init__.py",
+      "target": "module:taskflow.reporter"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/__init__.py",
+      "target": "module:taskflow.runner"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/__init__.py",
+      "target": "module:taskflow.scheduler"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/__init__.py",
+      "target": "module:taskflow.serializers"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/__init__.py",
+      "target": "module:taskflow.validators"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/cache.py",
+      "target": "module:__future__"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/cache.py",
+      "target": "module:pathlib"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/cache.py",
+      "target": "module:typing"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/cache.py",
+      "target": "module:taskflow.models"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/cache.py",
+      "target": "src/taskflow/cache.py::ResultCache"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "call:KeyError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "call:pop"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "call:clear"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "call:len"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "call:Path"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "call:mkdir"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "call:hexdigest"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "call:exists"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "call:write_text"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "call:glob"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "call:size"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "call:loads"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "call:dumps"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "call:unlink"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "call:round"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "call:sha256"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "call:read_text"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "call:encode"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "src/taskflow/cache.py::ResultCache::__init__"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "src/taskflow/cache.py::ResultCache::compute_key"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "src/taskflow/cache.py::ResultCache::has"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "src/taskflow/cache.py::ResultCache::get"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "src/taskflow/cache.py::ResultCache::set"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "src/taskflow/cache.py::ResultCache::invalidate"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "src/taskflow/cache.py::ResultCache::clear"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "src/taskflow/cache.py::ResultCache::size"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/cache.py::ResultCache",
+      "target": "src/taskflow/cache.py::ResultCache::stats"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:clear",
+      "target": "src/taskflow/cache.py::ResultCache::clear"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:size",
+      "target": "src/taskflow/cache.py::ResultCache::size"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::__init__",
+      "target": "call:Path"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::__init__",
+      "target": "call:mkdir"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::compute_key",
+      "target": "call:hexdigest"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::compute_key",
+      "target": "call:sha256"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::compute_key",
+      "target": "call:encode"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::has",
+      "target": "call:exists"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::get",
+      "target": "call:KeyError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::get",
+      "target": "call:exists"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::get",
+      "target": "call:loads"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::get",
+      "target": "call:read_text"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::set",
+      "target": "call:write_text"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::set",
+      "target": "call:dumps"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::invalidate",
+      "target": "call:pop"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::invalidate",
+      "target": "call:exists"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::invalidate",
+      "target": "call:unlink"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::clear",
+      "target": "call:clear"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::clear",
+      "target": "call:exists"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::clear",
+      "target": "call:glob"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::clear",
+      "target": "call:unlink"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::size",
+      "target": "call:len"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::stats",
+      "target": "call:size"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cache.py::ResultCache::stats",
+      "target": "call:round"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/cli.py",
+      "target": "module:__future__"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/cli.py",
+      "target": "module:pathlib"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/cli.py",
+      "target": "module:typing"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/cli.py",
+      "target": "module:taskflow.cache"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/cli.py",
+      "target": "module:taskflow.graph"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/cli.py",
+      "target": "module:taskflow.inspector"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/cli.py",
+      "target": "module:taskflow.models"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/cli.py",
+      "target": "module:taskflow.parser"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/cli.py",
+      "target": "module:taskflow.registry"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/cli.py",
+      "target": "module:taskflow.reporter"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/cli.py",
+      "target": "module:taskflow.runner"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/cli.py",
+      "target": "module:taskflow.validators"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/cli.py",
+      "target": "src/taskflow/cli.py::_handle_run"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/cli.py",
+      "target": "src/taskflow/cli.py::_handle_validate"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/cli.py",
+      "target": "src/taskflow/cli.py::_handle_inspect"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/cli.py",
+      "target": "src/taskflow/cli.py::_handle_graph"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/cli.py",
+      "target": "src/taskflow/cli.py::main"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_run",
+      "target": "call:parse_workflow_file"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_run",
+      "target": "call:WorkflowConfig"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_run",
+      "target": "call:TaskRunner"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_run",
+      "target": "call:run"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_run",
+      "target": "call:print"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_run",
+      "target": "call:ResultCache"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_run",
+      "target": "call:format_report"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_run",
+      "target": "call:build_default_registry"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:parse_workflow_file",
+      "target": "src/taskflow/parser.py::parse_workflow_file"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:WorkflowConfig",
+      "target": "src/taskflow/models.py::WorkflowConfig"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:TaskRunner",
+      "target": "src/taskflow/runner.py::TaskRunner"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:run",
+      "target": "src/taskflow/runner.py::TaskRunner::run"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:ResultCache",
+      "target": "src/taskflow/cache.py::ResultCache"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:format_report",
+      "target": "src/taskflow/reporter.py::format_report"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:build_default_registry",
+      "target": "src/taskflow/registry.py::build_default_registry"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_validate",
+      "target": "call:parse_workflow_file"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_validate",
+      "target": "call:build_default_registry"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_validate",
+      "target": "call:WorkflowValidator"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_validate",
+      "target": "call:validate"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_validate",
+      "target": "call:print"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_validate",
+      "target": "call:keys"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_validate",
+      "target": "call:len"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:WorkflowValidator",
+      "target": "src/taskflow/validators.py::WorkflowValidator"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:validate",
+      "target": "src/taskflow/validators.py::WorkflowValidator::validate"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_inspect",
+      "target": "call:parse_workflow_file"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_inspect",
+      "target": "call:explain_workflow"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_inspect",
+      "target": "call:print"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_inspect",
+      "target": "call:enumerate"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_inspect",
+      "target": "call:join"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:explain_workflow",
+      "target": "src/taskflow/inspector.py::explain_workflow"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_graph",
+      "target": "call:parse_workflow_file"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_graph",
+      "target": "call:WorkflowGraph"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_graph",
+      "target": "call:print"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::_handle_graph",
+      "target": "call:to_dot"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:WorkflowGraph",
+      "target": "src/taskflow/graph.py::WorkflowGraph"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:to_dot",
+      "target": "src/taskflow/graph.py::WorkflowGraph::to_dot"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::main",
+      "target": "call:ArgumentParser"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::main",
+      "target": "call:add_subparsers"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::main",
+      "target": "call:add_parser"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::main",
+      "target": "call:add_argument"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::main",
+      "target": "call:parse_args"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::main",
+      "target": "call:_handle_run"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::main",
+      "target": "call:_handle_validate"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::main",
+      "target": "call:_handle_inspect"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/cli.py::main",
+      "target": "call:_handle_graph"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:_handle_run",
+      "target": "src/taskflow/cli.py::_handle_run"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:_handle_validate",
+      "target": "src/taskflow/cli.py::_handle_validate"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:_handle_inspect",
+      "target": "src/taskflow/cli.py::_handle_inspect"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:_handle_graph",
+      "target": "src/taskflow/cli.py::_handle_graph"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/config.py",
+      "target": "module:__future__"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/config.py",
+      "target": "module:pathlib"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/config.py",
+      "target": "module:typing"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/config.py",
+      "target": "module:taskflow.models"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/config.py",
+      "target": "src/taskflow/config.py::_parse_bool"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/config.py",
+      "target": "src/taskflow/config.py::load_config_from_dict"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/config.py",
+      "target": "src/taskflow/config.py::load_config_from_env"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/config.py",
+      "target": "src/taskflow/config.py::load_config"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::_parse_bool",
+      "target": "call:isinstance"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::_parse_bool",
+      "target": "call:lower"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::_parse_bool",
+      "target": "call:ConfigError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::_parse_bool",
+      "target": "call:strip"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::_parse_bool",
+      "target": "call:str"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:ConfigError",
+      "target": "src/taskflow/models.py::ConfigError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config_from_dict",
+      "target": "call:WorkflowConfig"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config_from_dict",
+      "target": "call:set"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config_from_dict",
+      "target": "call:ConfigError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config_from_dict",
+      "target": "call:_parse_bool"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config_from_dict",
+      "target": "call:Path"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config_from_dict",
+      "target": "call:str"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config_from_dict",
+      "target": "call:keys"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config_from_dict",
+      "target": "call:int"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config_from_dict",
+      "target": "call:join"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config_from_dict",
+      "target": "call:sorted"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:set",
+      "target": "src/taskflow/cache.py::ResultCache::set"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:_parse_bool",
+      "target": "src/taskflow/config.py::_parse_bool"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config_from_env",
+      "target": "call:items"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config_from_env",
+      "target": "call:load_config_from_dict"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config_from_env",
+      "target": "call:strip"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:load_config_from_dict",
+      "target": "src/taskflow/config.py::load_config_from_dict"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config",
+      "target": "call:load_config_from_env"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config",
+      "target": "call:load_config_from_dict"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config",
+      "target": "call:Path"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config",
+      "target": "call:update"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config",
+      "target": "call:exists"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config",
+      "target": "call:ConfigError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config",
+      "target": "call:loads"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config",
+      "target": "call:isinstance"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config",
+      "target": "call:strip"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config",
+      "target": "call:getattr"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config",
+      "target": "call:read_text"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/config.py::load_config",
+      "target": "call:upper"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:load_config_from_env",
+      "target": "src/taskflow/config.py::load_config_from_env"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/graph.py",
+      "target": "module:__future__"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/graph.py",
+      "target": "module:collections"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/graph.py",
+      "target": "module:typing"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/graph.py",
+      "target": "module:taskflow.models"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/graph.py",
+      "target": "src/taskflow/graph.py::WorkflowGraph"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:_build"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:items"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:list"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:sorted"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:set"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:deque"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:get_roots"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:detect_cycles"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:heapify"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:topological_sort"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:max"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:join"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:sort"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:popleft"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:add"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:len"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:heappop"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:CycleDetectedError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:values"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:extend"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:dfs"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:MissingDependencyError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "call:heappush"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "src/taskflow/graph.py::WorkflowGraph::__init__"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "src/taskflow/graph.py::WorkflowGraph::_build"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "src/taskflow/graph.py::WorkflowGraph::get_upstream"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "src/taskflow/graph.py::WorkflowGraph::get_downstream"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "src/taskflow/graph.py::WorkflowGraph::get_roots"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "src/taskflow/graph.py::WorkflowGraph::get_leaves"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "src/taskflow/graph.py::WorkflowGraph::ancestors"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "src/taskflow/graph.py::WorkflowGraph::descendants"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "src/taskflow/graph.py::WorkflowGraph::detect_cycles"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "src/taskflow/graph.py::WorkflowGraph::topological_sort"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "src/taskflow/graph.py::WorkflowGraph::execution_levels"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "src/taskflow/graph.py::WorkflowGraph::critical_path_depth"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/graph.py::WorkflowGraph",
+      "target": "src/taskflow/graph.py::WorkflowGraph::to_dot"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:_build",
+      "target": "src/taskflow/graph.py::WorkflowGraph::_build"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:get_roots",
+      "target": "src/taskflow/graph.py::WorkflowGraph::get_roots"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:detect_cycles",
+      "target": "src/taskflow/graph.py::WorkflowGraph::detect_cycles"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:topological_sort",
+      "target": "src/taskflow/graph.py::WorkflowGraph::topological_sort"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:CycleDetectedError",
+      "target": "src/taskflow/models.py::CycleDetectedError"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:MissingDependencyError",
+      "target": "src/taskflow/models.py::MissingDependencyError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::__init__",
+      "target": "call:_build"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::_build",
+      "target": "call:items"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::_build",
+      "target": "call:sort"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::_build",
+      "target": "call:MissingDependencyError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::_build",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::get_upstream",
+      "target": "call:list"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::get_downstream",
+      "target": "call:list"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::get_roots",
+      "target": "call:sorted"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::get_roots",
+      "target": "call:items"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::get_leaves",
+      "target": "call:sorted"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::get_leaves",
+      "target": "call:items"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::ancestors",
+      "target": "call:set"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::ancestors",
+      "target": "call:deque"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::ancestors",
+      "target": "call:popleft"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::ancestors",
+      "target": "call:add"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::ancestors",
+      "target": "call:extend"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::descendants",
+      "target": "call:set"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::descendants",
+      "target": "call:deque"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::descendants",
+      "target": "call:popleft"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::descendants",
+      "target": "call:add"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::descendants",
+      "target": "call:extend"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::detect_cycles",
+      "target": "call:set"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::detect_cycles",
+      "target": "call:get_roots"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::detect_cycles",
+      "target": "call:sorted"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::detect_cycles",
+      "target": "call:add"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::detect_cycles",
+      "target": "call:dfs"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::detect_cycles",
+      "target": "call:CycleDetectedError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::topological_sort",
+      "target": "call:detect_cycles"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::topological_sort",
+      "target": "call:heapify"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::topological_sort",
+      "target": "call:len"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::topological_sort",
+      "target": "call:heappop"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::topological_sort",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::topological_sort",
+      "target": "call:CycleDetectedError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::topological_sort",
+      "target": "call:items"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::topological_sort",
+      "target": "call:heappush"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::execution_levels",
+      "target": "call:detect_cycles"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::execution_levels",
+      "target": "call:deque"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::execution_levels",
+      "target": "call:len"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::execution_levels",
+      "target": "call:sorted"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::execution_levels",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::execution_levels",
+      "target": "call:items"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::critical_path_depth",
+      "target": "call:topological_sort"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::critical_path_depth",
+      "target": "call:max"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::critical_path_depth",
+      "target": "call:values"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::to_dot",
+      "target": "call:sorted"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::to_dot",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/graph.py::WorkflowGraph::to_dot",
+      "target": "call:join"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/hooks.py",
+      "target": "module:__future__"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/hooks.py",
+      "target": "module:dataclasses"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/hooks.py",
+      "target": "module:enum"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/hooks.py",
+      "target": "module:typing"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/hooks.py",
+      "target": "module:taskflow.models"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/hooks.py",
+      "target": "src/taskflow/hooks.py::HookEvent"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/hooks.py",
+      "target": "src/taskflow/hooks.py::HookManager"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/hooks.py",
+      "target": "src/taskflow/hooks.py::AuditLogHook"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/hooks.py",
+      "target": "src/taskflow/hooks.py::TimingHook"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::HookManager",
+      "target": "call:RLock"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::HookManager",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::HookManager",
+      "target": "call:list"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::HookManager",
+      "target": "call:len"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::HookManager",
+      "target": "call:callback"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::HookManager",
+      "target": "call:dict"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::HookManager",
+      "target": "call:HookError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::HookManager",
+      "target": "call:type"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/hooks.py::HookManager",
+      "target": "src/taskflow/hooks.py::HookManager::__init__"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/hooks.py::HookManager",
+      "target": "src/taskflow/hooks.py::HookManager::subscribe"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/hooks.py::HookManager",
+      "target": "src/taskflow/hooks.py::HookManager::subscribe_all"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/hooks.py::HookManager",
+      "target": "src/taskflow/hooks.py::HookManager::emit"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/hooks.py::HookManager",
+      "target": "src/taskflow/hooks.py::HookManager::listener_count"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:HookError",
+      "target": "src/taskflow/models.py::HookError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::HookManager::__init__",
+      "target": "call:RLock"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::HookManager::subscribe",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::HookManager::subscribe_all",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::HookManager::emit",
+      "target": "call:list"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::HookManager::emit",
+      "target": "call:callback"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::HookManager::emit",
+      "target": "call:dict"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::HookManager::emit",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::HookManager::emit",
+      "target": "call:HookError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::HookManager::emit",
+      "target": "call:type"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::HookManager::listener_count",
+      "target": "call:len"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::AuditLogHook",
+      "target": "call:field"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::AuditLogHook",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::AuditLogHook",
+      "target": "call:time"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::AuditLogHook",
+      "target": "call:dict"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::AuditLogHook",
+      "target": "call:get"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/hooks.py::AuditLogHook",
+      "target": "src/taskflow/hooks.py::AuditLogHook::__call__"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/hooks.py::AuditLogHook",
+      "target": "src/taskflow/hooks.py::AuditLogHook::events_for_task"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:get",
+      "target": "src/taskflow/cache.py::ResultCache::get"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:get",
+      "target": "src/taskflow/registry.py::CommandRegistry::get"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::AuditLogHook::__call__",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::AuditLogHook::__call__",
+      "target": "call:time"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::AuditLogHook::__call__",
+      "target": "call:dict"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::AuditLogHook::events_for_task",
+      "target": "call:get"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::TimingHook",
+      "target": "call:field"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::TimingHook",
+      "target": "call:get"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::TimingHook",
+      "target": "call:perf_counter"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::TimingHook",
+      "target": "call:round"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::TimingHook",
+      "target": "call:pop"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/hooks.py::TimingHook",
+      "target": "src/taskflow/hooks.py::TimingHook::__call__"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::TimingHook::__call__",
+      "target": "call:get"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::TimingHook::__call__",
+      "target": "call:perf_counter"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::TimingHook::__call__",
+      "target": "call:round"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/hooks.py::TimingHook::__call__",
+      "target": "call:pop"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/inspector.py",
+      "target": "module:__future__"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/inspector.py",
+      "target": "module:typing"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/inspector.py",
+      "target": "module:taskflow.graph"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/inspector.py",
+      "target": "module:taskflow.models"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/inspector.py",
+      "target": "src/taskflow/inspector.py::explain_workflow"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/inspector.py",
+      "target": "src/taskflow/inspector.py::find_impacted_tasks"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/inspector.py",
+      "target": "src/taskflow/inspector.py::diff_workflows"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/inspector.py::explain_workflow",
+      "target": "call:WorkflowGraph"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/inspector.py::explain_workflow",
+      "target": "call:topological_sort"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/inspector.py::explain_workflow",
+      "target": "call:execution_levels"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/inspector.py::explain_workflow",
+      "target": "call:len"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/inspector.py::explain_workflow",
+      "target": "call:get_roots"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/inspector.py::explain_workflow",
+      "target": "call:get_leaves"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/inspector.py::explain_workflow",
+      "target": "call:critical_path_depth"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:execution_levels",
+      "target": "src/taskflow/graph.py::WorkflowGraph::execution_levels"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:get_leaves",
+      "target": "src/taskflow/graph.py::WorkflowGraph::get_leaves"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:critical_path_depth",
+      "target": "src/taskflow/graph.py::WorkflowGraph::critical_path_depth"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/inspector.py::find_impacted_tasks",
+      "target": "call:WorkflowGraph"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/inspector.py::find_impacted_tasks",
+      "target": "call:descendants"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/inspector.py::find_impacted_tasks",
+      "target": "call:add"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/inspector.py::find_impacted_tasks",
+      "target": "call:sorted"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/inspector.py::find_impacted_tasks",
+      "target": "call:KeyError"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:descendants",
+      "target": "src/taskflow/graph.py::WorkflowGraph::descendants"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/inspector.py::diff_workflows",
+      "target": "call:set"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/inspector.py::diff_workflows",
+      "target": "call:sorted"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/inspector.py::diff_workflows",
+      "target": "call:keys"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/inspector.py::diff_workflows",
+      "target": "call:append"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/metrics.py",
+      "target": "module:__future__"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/metrics.py",
+      "target": "module:dataclasses"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/metrics.py",
+      "target": "module:typing"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/metrics.py",
+      "target": "module:taskflow.models"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/metrics.py",
+      "target": "src/taskflow/metrics.py::RunMetrics"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/metrics.py",
+      "target": "src/taskflow/metrics.py::MetricsCollector"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/metrics.py::RunMetrics",
+      "target": "call:field"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/metrics.py::RunMetrics",
+      "target": "call:max"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/metrics.py::RunMetrics",
+      "target": "call:round"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/metrics.py::RunMetrics",
+      "target": "call:cache_hit_ratio"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/metrics.py::RunMetrics",
+      "target": "call:slowest_task"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/metrics.py::RunMetrics",
+      "target": "src/taskflow/metrics.py::RunMetrics::slowest_task"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/metrics.py::RunMetrics",
+      "target": "src/taskflow/metrics.py::RunMetrics::cache_hit_ratio"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/metrics.py::RunMetrics",
+      "target": "src/taskflow/metrics.py::RunMetrics::to_dict"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:cache_hit_ratio",
+      "target": "src/taskflow/metrics.py::RunMetrics::cache_hit_ratio"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:slowest_task",
+      "target": "src/taskflow/metrics.py::RunMetrics::slowest_task"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/metrics.py::RunMetrics::slowest_task",
+      "target": "call:max"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/metrics.py::RunMetrics::cache_hit_ratio",
+      "target": "call:round"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/metrics.py::RunMetrics::to_dict",
+      "target": "call:round"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/metrics.py::RunMetrics::to_dict",
+      "target": "call:cache_hit_ratio"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/metrics.py::RunMetrics::to_dict",
+      "target": "call:slowest_task"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/metrics.py::MetricsCollector",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/metrics.py::MetricsCollector",
+      "target": "call:RunMetrics"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/metrics.py::MetricsCollector",
+      "target": "call:round"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/metrics.py::MetricsCollector",
+      "target": "call:len"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/metrics.py::MetricsCollector",
+      "target": "src/taskflow/metrics.py::MetricsCollector::__init__"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/metrics.py::MetricsCollector",
+      "target": "src/taskflow/metrics.py::MetricsCollector::record"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/metrics.py::MetricsCollector",
+      "target": "src/taskflow/metrics.py::MetricsCollector::finalize"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:RunMetrics",
+      "target": "src/taskflow/metrics.py::RunMetrics"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/metrics.py::MetricsCollector::record",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/metrics.py::MetricsCollector::finalize",
+      "target": "call:RunMetrics"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/metrics.py::MetricsCollector::finalize",
+      "target": "call:round"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/metrics.py::MetricsCollector::finalize",
+      "target": "call:len"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/models.py",
+      "target": "module:__future__"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/models.py",
+      "target": "module:dataclasses"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/models.py",
+      "target": "module:enum"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/models.py",
+      "target": "module:pathlib"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/models.py",
+      "target": "module:typing"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py",
+      "target": "src/taskflow/models.py::TaskFlowError"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py",
+      "target": "src/taskflow/models.py::CycleDetectedError"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py",
+      "target": "src/taskflow/models.py::MissingDependencyError"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py",
+      "target": "src/taskflow/models.py::WorkflowParseError"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py",
+      "target": "src/taskflow/models.py::ValidationError"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py",
+      "target": "src/taskflow/models.py::ConfigError"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py",
+      "target": "src/taskflow/models.py::SerializationError"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py",
+      "target": "src/taskflow/models.py::HookError"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py",
+      "target": "src/taskflow/models.py::TaskStatus"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py",
+      "target": "src/taskflow/models.py::TaskSpec"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py",
+      "target": "src/taskflow/models.py::TaskResult"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py",
+      "target": "src/taskflow/models.py::Workflow"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py",
+      "target": "src/taskflow/models.py::WorkflowConfig"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py",
+      "target": "src/taskflow/models.py::ValidationIssue"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py",
+      "target": "src/taskflow/models.py::ValidationReport"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py",
+      "target": "src/taskflow/models.py::ExecutionReport"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::TaskSpec",
+      "target": "call:field"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::TaskSpec",
+      "target": "call:ValueError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::TaskSpec",
+      "target": "call:strip"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py::TaskSpec",
+      "target": "src/taskflow/models.py::TaskSpec::__post_init__"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::TaskSpec::__post_init__",
+      "target": "call:ValueError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::TaskSpec::__post_init__",
+      "target": "call:strip"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::Workflow",
+      "target": "call:field"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::Workflow",
+      "target": "call:sorted"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::Workflow",
+      "target": "call:keys"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::Workflow",
+      "target": "call:values"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py::Workflow",
+      "target": "src/taskflow/models.py::Workflow::add_task"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py::Workflow",
+      "target": "src/taskflow/models.py::Workflow::get_task"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py::Workflow",
+      "target": "src/taskflow/models.py::Workflow::task_names"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py::Workflow",
+      "target": "src/taskflow/models.py::Workflow::tasks_by_tag"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::Workflow::task_names",
+      "target": "call:sorted"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::Workflow::task_names",
+      "target": "call:keys"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::Workflow::tasks_by_tag",
+      "target": "call:values"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::WorkflowConfig",
+      "target": "call:ConfigError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::WorkflowConfig",
+      "target": "call:Path"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::WorkflowConfig",
+      "target": "call:isinstance"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py::WorkflowConfig",
+      "target": "src/taskflow/models.py::WorkflowConfig::__post_init__"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::WorkflowConfig::__post_init__",
+      "target": "call:ConfigError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::WorkflowConfig::__post_init__",
+      "target": "call:Path"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::WorkflowConfig::__post_init__",
+      "target": "call:isinstance"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::ValidationReport",
+      "target": "call:field"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::ValidationReport",
+      "target": "call:len"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py::ValidationReport",
+      "target": "src/taskflow/models.py::ValidationReport::errors"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py::ValidationReport",
+      "target": "src/taskflow/models.py::ValidationReport::warnings"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py::ValidationReport",
+      "target": "src/taskflow/models.py::ValidationReport::is_valid"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::ValidationReport::is_valid",
+      "target": "call:len"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::ExecutionReport",
+      "target": "call:field"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::ExecutionReport",
+      "target": "call:all"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::ExecutionReport",
+      "target": "call:values"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/models.py::ExecutionReport",
+      "target": "src/taskflow/models.py::ExecutionReport::succeeded"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::ExecutionReport::succeeded",
+      "target": "call:all"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/models.py::ExecutionReport::succeeded",
+      "target": "call:values"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/parser.py",
+      "target": "module:__future__"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/parser.py",
+      "target": "module:pathlib"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/parser.py",
+      "target": "module:typing"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/parser.py",
+      "target": "module:taskflow.models"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/parser.py",
+      "target": "src/taskflow/parser.py::_coerce_value"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/parser.py",
+      "target": "src/taskflow/parser.py::parse_workflow"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/parser.py",
+      "target": "src/taskflow/parser.py::parse_workflow_file"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::_coerce_value",
+      "target": "call:strip"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::_coerce_value",
+      "target": "call:lower"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::_coerce_value",
+      "target": "call:int"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::_coerce_value",
+      "target": "call:float"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:enumerate"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:flush_task"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:Workflow"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:TaskSpec"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:splitlines"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:strip"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:startswith"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:split"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:WorkflowParseError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:_coerce_value"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:endswith"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:str"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:list"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:dict"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:int"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:bool"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:get"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:extend"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:len"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow",
+      "target": "call:float"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:Workflow",
+      "target": "src/taskflow/models.py::Workflow"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:TaskSpec",
+      "target": "src/taskflow/models.py::TaskSpec"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:WorkflowParseError",
+      "target": "src/taskflow/models.py::WorkflowParseError"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:_coerce_value",
+      "target": "src/taskflow/parser.py::_coerce_value"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow_file",
+      "target": "call:Path"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow_file",
+      "target": "call:read_text"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow_file",
+      "target": "call:parse_workflow"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow_file",
+      "target": "call:exists"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow_file",
+      "target": "call:FileNotFoundError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow_file",
+      "target": "call:lower"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow_file",
+      "target": "call:loads"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow_file",
+      "target": "call:Workflow"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow_file",
+      "target": "call:set"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow_file",
+      "target": "call:get"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow_file",
+      "target": "call:add"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow_file",
+      "target": "call:add_task"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow_file",
+      "target": "call:WorkflowParseError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/parser.py::parse_workflow_file",
+      "target": "call:TaskSpec"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:parse_workflow",
+      "target": "src/taskflow/parser.py::parse_workflow"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:add_task",
+      "target": "src/taskflow/models.py::Workflow::add_task"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/registry.py",
+      "target": "module:__future__"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/registry.py",
+      "target": "module:typing"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/registry.py",
+      "target": "src/taskflow/registry.py::CommandRegistry"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/registry.py",
+      "target": "src/taskflow/registry.py::build_default_registry"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry",
+      "target": "call:get"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry",
+      "target": "call:resolve_name"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry",
+      "target": "call:sorted"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry",
+      "target": "call:dict"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry",
+      "target": "call:items"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry",
+      "target": "call:ValueError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry",
+      "target": "call:keys"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry",
+      "target": "call:register"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry",
+      "target": "call:strip"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/registry.py::CommandRegistry",
+      "target": "src/taskflow/registry.py::CommandRegistry::__init__"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/registry.py::CommandRegistry",
+      "target": "src/taskflow/registry.py::CommandRegistry::register"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/registry.py::CommandRegistry",
+      "target": "src/taskflow/registry.py::CommandRegistry::resolve_name"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/registry.py::CommandRegistry",
+      "target": "src/taskflow/registry.py::CommandRegistry::get"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/registry.py::CommandRegistry",
+      "target": "src/taskflow/registry.py::CommandRegistry::has"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/registry.py::CommandRegistry",
+      "target": "src/taskflow/registry.py::CommandRegistry::list_commands"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/registry.py::CommandRegistry",
+      "target": "src/taskflow/registry.py::CommandRegistry::describe"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/registry.py::CommandRegistry",
+      "target": "src/taskflow/registry.py::CommandRegistry::as_dict"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:resolve_name",
+      "target": "src/taskflow/registry.py::CommandRegistry::resolve_name"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:register",
+      "target": "src/taskflow/registry.py::CommandRegistry::register"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:register",
+      "target": "src/taskflow/runner.py::TaskRunner::register"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry::__init__",
+      "target": "call:items"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry::__init__",
+      "target": "call:register"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry::register",
+      "target": "call:ValueError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry::register",
+      "target": "call:strip"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry::resolve_name",
+      "target": "call:get"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry::get",
+      "target": "call:resolve_name"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry::get",
+      "target": "call:get"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry::has",
+      "target": "call:get"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry::list_commands",
+      "target": "call:sorted"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry::list_commands",
+      "target": "call:keys"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry::describe",
+      "target": "call:resolve_name"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry::describe",
+      "target": "call:get"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry::as_dict",
+      "target": "call:dict"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::CommandRegistry::as_dict",
+      "target": "call:items"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:CommandRegistry"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:register"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:as_dict"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:str"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:get"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:upper"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:lower"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:join"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:len"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:float"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:dict"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:update"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:format"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:sleep"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:split"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:sum"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:max"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:sorted"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/registry.py::build_default_registry",
+      "target": "call:values"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:CommandRegistry",
+      "target": "src/taskflow/registry.py::CommandRegistry"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:as_dict",
+      "target": "src/taskflow/registry.py::CommandRegistry::as_dict"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/reporter.py",
+      "target": "module:__future__"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/reporter.py",
+      "target": "module:typing"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/reporter.py",
+      "target": "module:taskflow.models"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/reporter.py",
+      "target": "src/taskflow/reporter.py::compute_stats"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/reporter.py",
+      "target": "src/taskflow/reporter.py::format_text"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/reporter.py",
+      "target": "src/taskflow/reporter.py::format_markdown"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/reporter.py",
+      "target": "src/taskflow/reporter.py::format_report"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/reporter.py::compute_stats",
+      "target": "call:values"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/reporter.py::compute_stats",
+      "target": "call:len"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/reporter.py::compute_stats",
+      "target": "call:round"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/reporter.py::compute_stats",
+      "target": "call:get"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/reporter.py::format_text",
+      "target": "call:compute_stats"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/reporter.py::format_text",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/reporter.py::format_text",
+      "target": "call:join"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/reporter.py::format_text",
+      "target": "call:repr"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:compute_stats",
+      "target": "src/taskflow/reporter.py::compute_stats"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/reporter.py::format_markdown",
+      "target": "call:compute_stats"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/reporter.py::format_markdown",
+      "target": "call:join"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/reporter.py::format_markdown",
+      "target": "call:replace"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/reporter.py::format_markdown",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/reporter.py::format_markdown",
+      "target": "call:repr"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/reporter.py::format_report",
+      "target": "call:ValueError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/reporter.py::format_report",
+      "target": "call:format_text"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/reporter.py::format_report",
+      "target": "call:format_markdown"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:format_text",
+      "target": "src/taskflow/reporter.py::format_text"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:format_markdown",
+      "target": "src/taskflow/reporter.py::format_markdown"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/runner.py",
+      "target": "module:__future__"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/runner.py",
+      "target": "module:concurrent.futures"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/runner.py",
+      "target": "module:typing"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/runner.py",
+      "target": "module:taskflow.cache"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/runner.py",
+      "target": "module:taskflow.hooks"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/runner.py",
+      "target": "module:taskflow.metrics"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/runner.py",
+      "target": "module:taskflow.models"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/runner.py",
+      "target": "module:taskflow.scheduler"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/runner.py",
+      "target": "src/taskflow/runner.py::TaskRunner"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:dict"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:get"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:perf_counter"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:max"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:range"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:emit"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:TaskResult"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:_execute_with_retries"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:ExecutionScheduler"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:build_plan"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:MetricsCollector"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:finalize"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:ExecutionReport"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:WorkflowConfig"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:HookManager"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:compute_key"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:has"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:set"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:handler"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:len"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:record"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:round"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:to_dict"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:ThreadPoolExecutor"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:as_completed"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:has_any_failure"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:get_task"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:_run_single_task"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:submit"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:result"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:get_upstream"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:join"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "call:type"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "src/taskflow/runner.py::TaskRunner::__init__"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "src/taskflow/runner.py::TaskRunner::register"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "src/taskflow/runner.py::TaskRunner::_execute_with_retries"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "src/taskflow/runner.py::TaskRunner::_run_single_task"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/runner.py::TaskRunner",
+      "target": "src/taskflow/runner.py::TaskRunner::run"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:emit",
+      "target": "src/taskflow/hooks.py::HookManager::emit"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:TaskResult",
+      "target": "src/taskflow/models.py::TaskResult"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:_execute_with_retries",
+      "target": "src/taskflow/runner.py::TaskRunner::_execute_with_retries"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:ExecutionScheduler",
+      "target": "src/taskflow/scheduler.py::ExecutionScheduler"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:build_plan",
+      "target": "src/taskflow/scheduler.py::ExecutionScheduler::build_plan"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:MetricsCollector",
+      "target": "src/taskflow/metrics.py::MetricsCollector"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:finalize",
+      "target": "src/taskflow/metrics.py::MetricsCollector::finalize"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:ExecutionReport",
+      "target": "src/taskflow/models.py::ExecutionReport"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:HookManager",
+      "target": "src/taskflow/hooks.py::HookManager"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:compute_key",
+      "target": "src/taskflow/cache.py::ResultCache::compute_key"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:has",
+      "target": "src/taskflow/cache.py::ResultCache::has"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:has",
+      "target": "src/taskflow/registry.py::CommandRegistry::has"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:record",
+      "target": "src/taskflow/metrics.py::MetricsCollector::record"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:to_dict",
+      "target": "src/taskflow/metrics.py::RunMetrics::to_dict"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:has_any_failure",
+      "target": "src/taskflow/scheduler.py::ExecutionScheduler::has_any_failure"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:get_task",
+      "target": "src/taskflow/models.py::Workflow::get_task"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:_run_single_task",
+      "target": "src/taskflow/runner.py::TaskRunner::_run_single_task"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:get_upstream",
+      "target": "src/taskflow/graph.py::WorkflowGraph::get_upstream"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::__init__",
+      "target": "call:dict"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::__init__",
+      "target": "call:WorkflowConfig"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::__init__",
+      "target": "call:HookManager"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::_execute_with_retries",
+      "target": "call:get"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::_execute_with_retries",
+      "target": "call:perf_counter"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::_execute_with_retries",
+      "target": "call:max"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::_execute_with_retries",
+      "target": "call:range"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::_execute_with_retries",
+      "target": "call:emit"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::_execute_with_retries",
+      "target": "call:TaskResult"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::_execute_with_retries",
+      "target": "call:handler"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::_execute_with_retries",
+      "target": "call:dict"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::_execute_with_retries",
+      "target": "call:type"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::_run_single_task",
+      "target": "call:emit"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::_run_single_task",
+      "target": "call:_execute_with_retries"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::_run_single_task",
+      "target": "call:TaskResult"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::_run_single_task",
+      "target": "call:compute_key"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::_run_single_task",
+      "target": "call:has"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::_run_single_task",
+      "target": "call:set"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::_run_single_task",
+      "target": "call:get"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::_run_single_task",
+      "target": "call:join"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:perf_counter"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:ExecutionScheduler"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:build_plan"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:MetricsCollector"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:emit"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:finalize"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:ExecutionReport"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:len"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:record"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:round"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:to_dict"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:ThreadPoolExecutor"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:as_completed"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:has_any_failure"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:TaskResult"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:get_task"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:_run_single_task"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:submit"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:result"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/runner.py::TaskRunner::run",
+      "target": "call:get_upstream"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/scheduler.py",
+      "target": "module:__future__"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/scheduler.py",
+      "target": "module:dataclasses"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/scheduler.py",
+      "target": "module:typing"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/scheduler.py",
+      "target": "module:taskflow.graph"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/scheduler.py",
+      "target": "module:taskflow.models"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/scheduler.py",
+      "target": "src/taskflow/scheduler.py::ExecutionPlan"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/scheduler.py",
+      "target": "src/taskflow/scheduler.py::ExecutionScheduler"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler",
+      "target": "call:WorkflowGraph"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler",
+      "target": "call:topological_sort"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler",
+      "target": "call:execution_levels"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler",
+      "target": "call:max"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler",
+      "target": "call:ExecutionPlan"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler",
+      "target": "call:get_upstream"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler",
+      "target": "call:any"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler",
+      "target": "call:len"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler",
+      "target": "call:values"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler",
+      "target": "src/taskflow/scheduler.py::ExecutionScheduler::__init__"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler",
+      "target": "src/taskflow/scheduler.py::ExecutionScheduler::build_plan"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler",
+      "target": "src/taskflow/scheduler.py::ExecutionScheduler::failed_upstream_deps"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler",
+      "target": "src/taskflow/scheduler.py::ExecutionScheduler::has_any_failure"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:ExecutionPlan",
+      "target": "src/taskflow/scheduler.py::ExecutionPlan"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler::__init__",
+      "target": "call:WorkflowGraph"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler::build_plan",
+      "target": "call:topological_sort"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler::build_plan",
+      "target": "call:execution_levels"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler::build_plan",
+      "target": "call:max"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler::build_plan",
+      "target": "call:ExecutionPlan"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler::build_plan",
+      "target": "call:len"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler::failed_upstream_deps",
+      "target": "call:get_upstream"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler::has_any_failure",
+      "target": "call:any"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/scheduler.py::ExecutionScheduler::has_any_failure",
+      "target": "call:values"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/serializers.py",
+      "target": "module:__future__"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/serializers.py",
+      "target": "module:typing"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/serializers.py",
+      "target": "module:taskflow.models"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/serializers.py",
+      "target": "src/taskflow/serializers.py::workflow_to_dict"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/serializers.py",
+      "target": "src/taskflow/serializers.py::workflow_to_tfw"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/serializers.py",
+      "target": "src/taskflow/serializers.py::report_to_csv"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/serializers.py::workflow_to_dict",
+      "target": "call:sorted"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/serializers.py::workflow_to_dict",
+      "target": "call:SerializationError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/serializers.py::workflow_to_dict",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/serializers.py::workflow_to_dict",
+      "target": "call:dict"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/serializers.py::workflow_to_dict",
+      "target": "call:list"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:SerializationError",
+      "target": "src/taskflow/models.py::SerializationError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/serializers.py::workflow_to_tfw",
+      "target": "call:sorted"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/serializers.py::workflow_to_tfw",
+      "target": "call:SerializationError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/serializers.py::workflow_to_tfw",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/serializers.py::workflow_to_tfw",
+      "target": "call:join"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/serializers.py::workflow_to_tfw",
+      "target": "call:isinstance"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/serializers.py::workflow_to_tfw",
+      "target": "call:str"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/serializers.py::report_to_csv",
+      "target": "call:StringIO"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/serializers.py::report_to_csv",
+      "target": "call:writer"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/serializers.py::report_to_csv",
+      "target": "call:writerow"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/serializers.py::report_to_csv",
+      "target": "call:getvalue"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/serializers.py::report_to_csv",
+      "target": "call:lower"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/serializers.py::report_to_csv",
+      "target": "call:str"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/validators.py",
+      "target": "module:__future__"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/validators.py",
+      "target": "module:typing"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/validators.py",
+      "target": "module:taskflow.graph"
+    },
+    {
+      "kind": "imports",
+      "source": "src/taskflow/validators.py",
+      "target": "module:taskflow.models"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/validators.py",
+      "target": "src/taskflow/validators.py::WorkflowValidator"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator",
+      "target": "call:ValidationReport"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator",
+      "target": "call:sorted"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator",
+      "target": "call:set"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator",
+      "target": "call:items"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator",
+      "target": "call:WorkflowGraph"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator",
+      "target": "call:topological_sort"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator",
+      "target": "call:join"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator",
+      "target": "call:ValidationError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator",
+      "target": "call:strip"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator",
+      "target": "call:ValidationIssue"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator",
+      "target": "call:match"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator",
+      "target": "call:str"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/validators.py::WorkflowValidator",
+      "target": "src/taskflow/validators.py::WorkflowValidator::__init__"
+    },
+    {
+      "kind": "contains",
+      "source": "src/taskflow/validators.py::WorkflowValidator",
+      "target": "src/taskflow/validators.py::WorkflowValidator::validate"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:ValidationReport",
+      "target": "src/taskflow/models.py::ValidationReport"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:ValidationError",
+      "target": "src/taskflow/models.py::ValidationError"
+    },
+    {
+      "kind": "may_resolve_to",
+      "source": "call:ValidationIssue",
+      "target": "src/taskflow/models.py::ValidationIssue"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator::__init__",
+      "target": "call:set"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator::validate",
+      "target": "call:ValidationReport"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator::validate",
+      "target": "call:sorted"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator::validate",
+      "target": "call:append"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator::validate",
+      "target": "call:items"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator::validate",
+      "target": "call:WorkflowGraph"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator::validate",
+      "target": "call:topological_sort"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator::validate",
+      "target": "call:join"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator::validate",
+      "target": "call:ValidationError"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator::validate",
+      "target": "call:strip"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator::validate",
+      "target": "call:ValidationIssue"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator::validate",
+      "target": "call:match"
+    },
+    {
+      "kind": "calls",
+      "source": "src/taskflow/validators.py::WorkflowValidator::validate",
+      "target": "call:str"
+    }
+  ]
+}

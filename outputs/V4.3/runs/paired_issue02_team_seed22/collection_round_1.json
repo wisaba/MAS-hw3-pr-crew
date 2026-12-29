@@ -1,0 +1,8 @@
+{
+  "returncode": 0,
+  "output": "tests/test_cache.py::test_cache_set_get_invalidate_and_clear\ntests/test_cache.py::test_repeated_run_uses_cache\ntests/test_config_validator_inspector.py::test_config_loading_and_env\ntests/test_config_validator_inspector.py::test_validator_and_inspector\ntests/test_config_validator_inspector.py::test_command_registry_aliases\ntests/test_graph.py::test_linear_topological_order\ntests/test_graph.py::test_tree_branching_order_and_dot\ntests/test_graph.py::test_detects_direct_cycle\ntests/test_graph.py::test_detects_three_node_cycle\ntests/test_graph.py::test_missing_dependency_raises\ntests/test_parser.py::test_parse_valid_tfw\ntests/test_parser.py::test_parse_missing_workflow_header\ntests/test_parser.py::test_parse_missing_command\ntests/test_parser.py::test_parse_demo_file\ntests/test_reported_behavior.py::test_cache_key_contract\ntests/test_reported_behavior.py::test_changed_upstream_invalidates_consumer\ntests/test_reporter_cli.py::test_format_text_markdown_and_csv\ntests/test_reporter_cli.py::test_cli_subcommands\ntests/test_runner.py::test_runner_executes_pipeline_and_passes_upstream\ntests/test_runner.py::test_runner_skips_downstream_when_upstream_fails\ntests/test_runner.py::test_runner_succeeds_first_attempt_with_retries_configured\ntests/test_runner.py::test_sequential_fail_fast_stops_subsequent_tasks\n\n22 tests collected in 0.05s\n",
+  "timeout": false,
+  "seconds": 0.472,
+  "filesystem_isolation": "docker",
+  "docker_image": "sha256:7fc132757dc550aff0cbb87a8928458bf7620adece7f323c4b6a9fe92a604fdd"
+}

@@ -1,11 +1,11 @@
-# Core starter dependencies (add your chosen agent framework such as langgraph, crewai, smolagents, pydantic-ai, etc.)
-openai>=1.50.0
-python-dotenv>=1.0.1
-fastmcp>=0.4.0
-networkx>=3.3
-pytest>=8.3.0
-ruff>=0.7.0
-
-# Lightweight OpenTelemetry tracing -> Arize Phoenix
-arize-phoenix-otel>=0.6.0
-openinference-instrumentation-openai>=0.1.18
+langgraph==1.0.5
+mcp==1.29.0
+networkx==3.6.1
+pytest==8.3.3
+httpx==0.28.1
+requests==2.34.2
+nbformat==5.10.4
+matplotlib==3.11.2
+reportlab==5.2.0
+fastapi==0.168.5
+uvicorn==0.58.0

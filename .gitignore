@@ -12,3 +12,4 @@ traces/*.json
 traces/*.jsonl
 target_repo/.git/
 target_repo/debug_token.txt
+target_repo/.canary_secret.txt
